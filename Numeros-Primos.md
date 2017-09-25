@@ -11,9 +11,9 @@ int main ()
 {
    int num;
    int i;
-   int pri = 0;
    int op;
 do {
+        int pri = 0;
 
     printf("\nOla meu nome eh Vitor de souza e vou calcular numeros primos\n");
 
@@ -40,10 +40,12 @@ if (pri==2)
 printf("\nDeseja Continuar? 1 - Sim  2 - Nao:");
 scanf("%d", &op);}while (op==1);
 
-printf("\nObrigado ateh a proxima! Para ver meu código entre no link");
+printf("\nObrigado ateh a proxima! Para ver meu código entre no link:https://github.com/Faczera/Prog1/wiki/Numeros-Primos\n");
 
 
 
 system("pause");
 return 0;
 }
+
+
